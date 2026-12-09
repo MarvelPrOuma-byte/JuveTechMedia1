@@ -97,6 +97,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     scripts: [
       {
+        src: "https://www.googletagmanager.com/gtag/js?id=G-2TM4MD0H6H",
+        async: true,
+      },
+      {
+        type: "text/javascript",
+        children:
+          'window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-2TM4MD0H6H");',
+      },
+      {
         type: "text/javascript",
         children:
           '(() => { const saved = localStorage.getItem("juvetech-theme"); const dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches; document.documentElement.classList.toggle("dark", dark); document.documentElement.style.colorScheme = dark ? "dark" : "light"; document.querySelectorAll(\'link[rel="apple-touch-icon"]\').forEach((link) => { link.href = dark ? "/juvetechmedia-dark.png" : "/juvetechmedia.png"; }); })();',
