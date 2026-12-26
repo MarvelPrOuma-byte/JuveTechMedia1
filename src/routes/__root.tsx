@@ -119,6 +119,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           name: "JuveTech Media",
           url: SITE_URL,
           logo: absoluteUrl("/juvetechmedia.png"),
+          image: absoluteUrl("/juvetechmedia.png"),
           description:
             "Web design, SEO, paid advertising, graphic design and video production for businesses in Kenya.",
           sameAs: [
