@@ -1,0 +1,29 @@
+name: IndexNow after production deployment
+
+on:
+  status:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-${{ github.event.sha }}
+  cancel-in-progress: false
+
+jobs:
+  submit-changed-pages:
+    if: >-
+      github.event.context == 'Vercel – juvetechmedia' &&
+      github.event.state == 'success' &&
+      contains(github.event.branches.*.name, 'main')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.sha }}
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Submit changed public routes
+        run: node scripts/submit-indexnow.mjs --changed

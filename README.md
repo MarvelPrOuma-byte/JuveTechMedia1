@@ -74,6 +74,12 @@ when adding or removing public pages. After deployment, verify the domain in Goo
 and submit `https://www.juvetechmedia.co.ke/sitemap.xml`. Search rankings depend on many factors
 and cannot be guaranteed by site metadata alone.
 
+IndexNow submissions use the public verification key in `public/<key>.txt`; it is separate from
+`BingSiteAuth.xml` and is not a deployment credential. Manually preview and submit selected current
+sitemap URLs with `npm run indexnow -- --dry-run <URL>...` and `npm run indexnow -- <URL>...`.
+After successful production deployments, the IndexNow workflow submits only public routes mapped
+to changed route or content-data files; deployments with no matching public-page changes are skipped.
+
 ## Pages and content
 
 - `/portfolio` contains the King Solomon Comprehensive School website project and links to the live
