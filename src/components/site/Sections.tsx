@@ -69,7 +69,11 @@ export function Hero() {
 
   return (
     <section className="home-hero relative isolate overflow-hidden border-b">
-      <img className="hero-poster" src={heroPoster} alt="" aria-hidden="true" />
+      <img
+        className="hero-poster"
+        src={heroPoster}
+        alt="Digital marketing dashboards with analytics charts and campaign metrics"
+      />
       <video
         ref={videoRef}
         className="hero-video"

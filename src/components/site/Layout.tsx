@@ -104,8 +104,7 @@ export function Logo() {
         />
         <img
           src="/juvetechmedia-dark.png"
-          alt=""
-          aria-hidden="true"
+          alt="JuveTech Media logo"
           className="brand-logo-image brand-logo-image-dark"
           width={180}
           height={68}
