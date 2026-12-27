@@ -66,6 +66,18 @@ function PortfolioPage() {
                   for visitors to explore the school or apply.
                 </p>
               </section>
+              <section aria-labelledby="project-role">
+                <h3 id="project-role" className="mt-5 text-lg font-bold">
+                  Our Role in the Project
+                </h3>
+                <ul className="mt-2 grid list-disc gap-2 pl-5 leading-7 text-muted-foreground sm:grid-cols-2">
+                  <li>Website design</li>
+                  <li>Website development</li>
+                  <li>Web hosting management</li>
+                  <li>Website deployment</li>
+                  <li>Website maintenance</li>
+                </ul>
+              </section>
             </div>
             <a href={schoolWebsite} target="_blank" rel="noreferrer" className="btn-ghost">
               Visit live website <ArrowUpRight aria-hidden="true" />
