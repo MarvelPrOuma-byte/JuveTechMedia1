@@ -14,6 +14,8 @@ import {
   Mail,
   Newspaper,
   Briefcase,
+  Linkedin,
+  Youtube,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -40,6 +42,18 @@ const socials = [
     detail: "JuveTech Media",
     href: "https://www.facebook.com/profile.php?id=61596134745175",
     icon: Facebook,
+  },
+  {
+    label: "LinkedIn",
+    detail: "JuveTech Media",
+    href: "https://www.linkedin.com/company/145397049",
+    icon: Linkedin,
+  },
+  {
+    label: "YouTube",
+    detail: "JuveTech Media",
+    href: "https://www.youtube.com/@juvetechmedia-26",
+    icon: Youtube,
   },
   {
     label: "WhatsApp",

@@ -126,6 +126,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           sameAs: [
             "https://instagram.com/juvetech.media",
             "https://www.facebook.com/profile.php?id=61596134745175",
+            "https://www.linkedin.com/company/145397049",
+            "https://www.youtube.com/@juvetechmedia-26",
             "https://wa.me/254757544494",
           ],
           knowsAbout: [
