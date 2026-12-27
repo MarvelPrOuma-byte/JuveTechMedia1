@@ -10,9 +10,9 @@ export const Route = createFileRoute("/portfolio")({
   head: () =>
     pageHead(
       "/portfolio",
-      "Portfolio | JuveTech Media",
-      "Explore website and digital marketing projects from JuveTech Media.",
-      ["JuveTech Media portfolio", "school website design Kenya"],
+      "King Solomon Comprehensive School Website Project | JuveTech Media",
+      "JuveTech Media worked with King Solomon Comprehensive School on a website project. View the homepage screenshot and visit the school's public website.",
+      ["King Solomon Comprehensive School", "school website project", "JuveTech Media portfolio"],
     ),
   component: PortfolioPage,
 });
@@ -22,9 +22,9 @@ function PortfolioPage() {
     <>
       <section className="mx-auto max-w-7xl px-5 py-20">
         <SectionHead
-          eyebrow="Selected work"
-          title="Projects built around real client needs"
-          sub="A look at website and digital marketing work completed with our clients."
+          eyebrow="Client case study"
+          title="King Solomon Comprehensive School website project"
+          sub="JuveTech Media worked with King Solomon Comprehensive School on a website project. View the homepage screenshot and visit the public school website."
           primary
         />
         <article className="mx-auto mt-12 max-w-5xl overflow-hidden rounded-3xl border bg-card">
@@ -37,7 +37,7 @@ function PortfolioPage() {
           >
             <img
               src="/kingsolomon-homepage.png"
-              alt="King Solomon Comprehensive School homepage"
+              alt="Screenshot of the King Solomon Comprehensive School homepage showing its main navigation and school introduction"
               className="aspect-[16/8] w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
               width={1502}
               height={768}
@@ -51,12 +51,21 @@ function PortfolioPage() {
           <div className="grid gap-8 p-7 sm:p-10 md:grid-cols-[1fr_auto] md:items-start">
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.16em] text-primary">
-                Education · Website
+                Education · Website project
               </p>
-              <h2 className="mt-3 text-3xl font-extrabold">King Solomon Comprehensive School</h2>
-              <p className="mt-4 leading-7 text-muted-foreground">
-                JuveTech Media worked with King Solomon Comprehensive School on a website project.
-              </p>
+              <h2 className="mt-3 text-3xl font-extrabold">
+                King Solomon Comprehensive School website
+              </h2>
+              <section aria-labelledby="project-overview">
+                <h3 id="project-overview" className="mt-5 text-lg font-bold">
+                  Project overview
+                </h3>
+                <p className="mt-2 leading-7 text-muted-foreground">
+                  JuveTech Media worked with King Solomon Comprehensive School on a website project.
+                  The homepage screenshot shows the school introduction, main navigation, and links
+                  for visitors to explore the school or apply.
+                </p>
+              </section>
             </div>
             <a href={schoolWebsite} target="_blank" rel="noreferrer" className="btn-ghost">
               Visit live website <ArrowUpRight aria-hidden="true" />
