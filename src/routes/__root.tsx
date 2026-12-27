@@ -14,6 +14,7 @@ import appCss from "../styles.css?url";
 import { Header, Footer } from "../components/site/Layout";
 import { InteractiveEffects } from "../components/site/InteractiveEffects";
 import { absoluteUrl, SITE_URL } from "../lib/seo";
+import { serviceDetails } from "../lib/services";
 
 function NotFoundComponent() {
   return (
@@ -132,7 +133,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             "SEO and organic growth",
             "Performance marketing and paid media",
             "Marketing consultancy and strategy call booking",
+            "Social media management",
             "Web design",
+            "Web application development",
+            "Branding and visual identity",
+            "Local SEO",
             "Graphic design",
             "Video production",
           ],
@@ -149,11 +154,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           hasOfferCatalog: {
             "@type": "OfferCatalog",
             name: "Digital marketing services",
-            itemListElement: [
-              { "@type": "OfferCatalog", name: "SEO and organic growth agency services" },
-              { "@type": "OfferCatalog", name: "Performance marketing and paid media services" },
-              { "@type": "OfferCatalog", name: "Digital marketing consultancy" },
-            ],
+            itemListElement: serviceDetails.map((service) => ({
+              "@type": "OfferCatalog",
+              name: service.title,
+              description: service.summary,
+            })),
           },
         }),
       },
